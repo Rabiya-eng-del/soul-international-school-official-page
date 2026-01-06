@@ -20,12 +20,12 @@ const galleryImages = [
     category: 'Labs',
   },
   {
-    url: 'https://images.unsplash.com/photo-1546519638-68e109498ffc?w=800',
+    url: 'https://scontent.flhe44-1.fna.fbcdn.net/v/t39.30808-6/585898831_122152159214740262_8771486845781529298_n.jpg?_nc_cat=107&ccb=1-7&_nc_sid=833d8c&_nc_ohc=Mf7x0Ug3b3oQ7kNvwERKfAe&_nc_oc=AdkcCYLkDCl4WBX0OqdbgqvdsIKACPfehCnYtilSbb-_66MVk3z6tWs_uf2CKjc8Hdw&_nc_zt=23&_nc_ht=scontent.flhe44-1.fna&_nc_gid=cCRggfDqvpqLjnRDS64h1A&oh=00_AfpNg4Ks_sWNvEpVjPeNHbna3GWKm1BMe9FO2TTo0Pf_Pw&oe=6962EFEF',
     title: 'Sports Ground',
     category: 'Sports',
   },
   {
-    url: 'https://images.unsplash.com/photo-1529390079861-591de354faf5?w=800',
+    url: 'https://scontent.flhe44-1.fna.fbcdn.net/v/t39.30808-6/591737045_122153076848740262_4486741284277925704_n.jpg?_nc_cat=107&ccb=1-7&_nc_sid=833d8c&_nc_ohc=29-9BR-JPZIQ7kNvwE2D5Vp&_nc_oc=Adni_uo3R7f7vsZ7tz6XzIwCh5jow__mLimIBLnujHZLMbM3pFCpgVT3GRpYG2WBIE0&_nc_zt=23&_nc_ht=scontent.flhe44-1.fna&_nc_gid=mlLF6rrpEvdJEa-XghQspA&oh=00_AfrVbx1cb0Ww_yzfXVgIz9lRnKbs1wkxw4o8QmvOnxxI7g&oe=6962EC21',
     title: 'Annual Day',
     category: 'Events',
   },

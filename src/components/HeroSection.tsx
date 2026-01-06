@@ -76,7 +76,7 @@ const HeroSection = () => {
             transition={{ delay: 1.5 }}
           >
             {[
-              { icon: Users, value: '2000+', label: 'Students' },
+              { icon: Users, value: '250+', label: 'Students' },
               { icon: Award, value: '50+', label: 'Awards' },
               { icon: Star, value: '100%', label: 'Success Rate' },
             ].map((stat, index) => (

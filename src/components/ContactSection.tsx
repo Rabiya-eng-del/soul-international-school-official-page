@@ -8,17 +8,17 @@ const contactInfo = [
   {
     icon: MapPin,
     title: 'Address',
-    details: 'Soul International School, Main Boulevard, City Center',
+    details: 'Soul International Islamic School, Sabzazar, Lahore',
   },
   {
     icon: Phone,
     title: 'Phone',
-    details: '+92 300 1234567',
+    details: '+92 301 4004049',
   },
   {
     icon: Mail,
     title: 'Email',
-    details: 'info@soulinternational.edu',
+    details: 'soulinternational12@gmail.com',
   },
   {
     icon: Clock,

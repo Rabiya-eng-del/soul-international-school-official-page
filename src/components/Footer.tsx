@@ -31,7 +31,7 @@ const Footer = () => {
               {[Facebook, Twitter, Instagram, Youtube].map((Icon, index) => (
                 <motion.a
                   key={index}
-                  href="#"
+                  href="https://www.facebook.com/soulschools/about?section=year-overviews"
                   className="w-10 h-10 rounded-full bg-muted flex items-center justify-center text-muted-foreground hover:bg-primary hover:text-primary-foreground transition-colors"
                   whileHover={{ scale: 1.1, y: -2 }}
                   whileTap={{ scale: 0.95 }}
@@ -63,9 +63,9 @@ const Footer = () => {
           <div>
             <h4 className="font-display font-bold text-foreground mb-6">Contact Info</h4>
             <ul className="space-y-3 text-muted-foreground">
-              <li>Main Boulevard, City Center</li>
-              <li>+92 300 1234567</li>
-              <li>info@soulinternational.edu</li>
+              <li>Sabzazar , Lahore</li>
+              <li>+92 301 4004049</li>
+              <li>soulinternational12@gmail.com</li>
               <li>Mon - Sat: 8:00 AM - 4:00 PM</li>
             </ul>
           </div>
